@@ -1,0 +1,323 @@
+* { box-sizing: border-box; }
+
+/* HEADER PART */
+
+header {
+    /* background-color: rgba(220, 19, 19, 0.858); */
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+}
+#header-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #fff;
+}
+#slogan {
+    display: flex;
+    justify-content: center;
+    font-size: 20px;
+    width: 50%;
+}
+
+
+/* BODY AND MAIN */
+
+body {
+    margin: 0;
+    background-image: linear-gradient(to bottom, rgba(220, 19, 19, 0.858), rgba(213, 153, 153, 0.858));
+    /* background-color: rgba(207, 59, 59, 0.858);  */
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;  
+}
+#title {
+    color: #fff;
+    font-size: 50px;
+    margin-bottom: 0;
+}
+main { padding: 20px; }
+
+h2 {
+    color: rgba(220, 19, 19, 0.858);
+    margin: 0;
+}
+h3, h4 {
+    margin-top: 0;
+}
+#tip {
+    font-size: 13px;
+    color: gray;
+    margin-bottom: 20px;
+}
+
+/* ALL BLOCK SECTIONS*/
+
+#all-areas {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+#area-section, #goals-section {
+    border:  5px solid rgba(220, 19, 19, 0.858);
+    border-radius: 20px;
+    background-color: #fff;
+    padding: 50px;
+    width: 800px;
+}
+#today-section {
+    border:  5px solid rgba(220, 19, 19, 0.858);
+    border-radius: 20px;
+    background-color: #fff;
+    padding: 50px;
+    width: 1100px;
+}
+
+
+/* AREA LIST */
+
+#areas-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0;
+}
+.areas-elements {
+    background-color: lightgrey;
+    border:  2px solid rgba(220, 19, 19, 0.858);
+    border-radius: 10px;
+    padding: 5px;
+    list-style-type: none;
+}
+.area-icons, .area-expand {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.delete-btn, .expand-btn {
+    cursor: pointer;
+    margin: 0 10px 0 10px;
+
+}
+.area-title {
+    text-transform: uppercase;
+    font-weight: normal;
+    margin: 0;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+/* IDENTITY LIST */
+
+
+.identity-list {
+    display: none;
+}
+.identity-list.visible {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    background-color: #fff;
+    margin-top: 10px;
+    padding: 20px;
+}
+.identity-list.visible > li {
+    background-color: lightgrey;
+    padding: 6px;
+    border-radius: 20px;
+}
+.identity-elements {
+    display: flex;
+    justify-content: space-between;
+}
+.identity-text {
+    font-size: 14.5px;
+    margin: 0;
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+/* GOALS LIST */
+
+#goals-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0;
+}
+.goal-elements {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+.goal-text {
+    margin: 0;
+    min-width: 0;
+    overflow-wrap: anywhere;
+    font-size: 14.5px;
+}
+.goal-priority{
+    display: flex;
+    align-items: center;
+}
+.priority-selector {
+    display: flex;
+    text-align: center;
+    padding: 5px;
+    max-width: fit-content;
+    border-radius: 10px 0 0 10px;
+    border: 2px solid rgba(220, 19, 19, 0.858);
+    border-right: none;
+    flex-shrink: 0;
+}
+.date {
+    display: flex;
+    text-align: center;
+    padding: 5px;
+    border-radius: 0 10px 10px 0;
+    border: 2px solid rgba(220, 19, 19, 0.858);
+    flex-shrink: 0;
+}
+
+/* TASK LIST */
+
+#tasklist-section {
+    display: flex;
+    gap: 10px;
+}
+#tasklist {
+    display: flex;
+    align-items: center;
+}
+#tasklist-side {
+    user-select: none;
+    border-right: rgba(220, 19, 19, 0.858) 2px solid;
+    padding: 10px;
+}
+#side-btn {
+    cursor: pointer;
+}
+#side-btn:hover {
+    background-color:rgba(213, 153, 153, 0.858);
+    border-radius: 100%;
+}
+#tasklist-list {
+    padding: 0;
+}
+.tasklist-element {
+    display: flex;
+    align-items: center;
+}
+.tasklist-element > input, p {
+    margin: 0;
+}
+
+/* SCROLLER SECTION */
+
+#scroller {
+    display: flex;
+    gap: 10px;
+    overflow: hidden;
+    cursor: grab;
+    touch-action: pan-y;
+    user-select: none;
+}
+#scroller.dragging {
+    cursor: grabbing;
+}
+.card {
+    flex: 0 0 200px;
+    margin: 0;
+    padding: 10px;
+    background-color: rgba(213, 153, 153, 0.858);
+    border-radius: 10px;
+    height: fit-content;
+}
+
+
+/* FORMS AND BUTTONS OF AREA, IDENTITY, GOALS AND TASKS*/
+
+#areas-form, #goals-form, .identity-form {
+    display: flex;
+    justify-content: center;
+}
+#tasklist-form {
+    display: flex;
+    justify-content: left;
+}
+.add-identity, #add-area, #add-goal {
+    padding: 5px;
+    border-radius: 10px 0 0 10px;
+    border: 2px solid rgba(220, 19, 19, 0.858);
+    border-right: none;
+    width: 30%;
+}
+#add-tasklist {
+    padding: 5px;
+    border-radius: 10px 0 0 10px;
+    border: 2px solid rgba(220, 19, 19, 0.858);
+    border-right: none;
+    flex: 1 1 auto;
+    min-width: 0;
+}
+.add-identity-btn, #add-area-btn, #add-goal-btn, #add-tasklist-btn {
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 0 10px 10px 0;
+    border: 2px solid rgba(220, 19, 19, 0.858);
+    flex-shrink: 0;
+}
+
+
+@media only screen and (max-width: 800px) {
+
+/* HEADER PART */
+
+    #header-text {
+        display: flex;
+        justify-content: space-between;
+
+    }
+    #slogan {
+        display: flex;
+        flex-direction: column;
+    }
+    #slogan > p {
+        margin: 0;
+    }
+
+/* BODY AND MAIN */
+
+    main {
+        display: flex;
+        flex-direction: column;
+        justify-content: right;
+    }
+
+/* ALL BLOCK SECTIONS*/
+
+    #area-goals {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    }
+
+    #area-section, #goals-section {
+    border: 5px solid rgba(220, 19, 19, 0.858);
+    border-radius: 20px;
+    background-color: #fff;
+    padding: 20px;
+    width: 100%;
+    
+}
+    #today-section {
+    border:  5px solid rgba(220, 19, 19, 0.858);
+    border-radius: 20px;
+    background-color: #fff;
+    padding: 50px;
+    width: 100%;
+}
+}
